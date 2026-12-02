@@ -1,0 +1,11 @@
+{
+  "name": "dlook-lite",
+  "version": "0.2.8",
+  "private": true,
+  "type": "module",
+  "description": "DLsite work previews on other websites",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "build": "python scripts/pack_quick_preview.py"
+  }
+}

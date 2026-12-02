@@ -1,0 +1,4 @@
+* text=auto eol=lf
+quick-preview-extension/** -text
+*.png -text
+*.gif -text
